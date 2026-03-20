@@ -5,6 +5,7 @@ metadata:
   trigger: Writing Thai prose, editing Thai drafts, reviewing Thai content for AI patterns
   original: Based on stop-slop by Hardik Pandya (https://hvpandya.com)
   language: Thai (ภาษาไทย)
+  author: Purich Siritip (https://github.com/vikimark)
 ---
 
 # Stop Slop Thai (หยุดเขียนแบบ AI)
